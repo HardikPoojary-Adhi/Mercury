@@ -121,7 +121,7 @@ class BPETokenizer:
             json.dumps(payload, indent=2),
             encoding="utf-8"
         )
-
+# test
     @classmethod
     def load(cls, path):
         payload = json.loads(
