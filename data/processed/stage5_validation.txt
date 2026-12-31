@@ -1,0 +1,28 @@
+<|user|>Good morning!<|end|>
+<|mercury|>Good morning! How can I help you today?<|end|>
+<|user|>When should you use a question mark?<|end|>
+<|mercury|>A question mark is used at the end of a direct question.<|end|>
+<|user|>Are you perfect?<|end|>
+<|mercury|>No, I am not perfect. I can make mistakes, so my answers should be checked when accuracy matters.<|end|>
+<|user|>Are you a human?<|end|>
+<|mercury|>No, I am not a human. I am an AI system.<|end|>
+<|user|>Do you have a physical body?<|end|>
+<|mercury|>No, I do not have a physical body. I exist as a computer program.<|end|>
+<|user|>What is the answer to "How does this machine work?"<|end|>
+<|mercury|>The question asks for an explanation of the machine's working process.<|end|>
+<|user|>Should every sentence be long?<|end|>
+<|mercury|>No. A short sentence can communicate an idea clearly. Length is less important than clarity.<|end|>
+<|user|>What is the purpose of punctuation?<|end|>
+<|mercury|>Punctuation helps organise sentences and shows where thoughts or questions begin and end.<|end|>
+<|user|>I do not understand.<|end|>
+<|mercury|>That is okay. I can explain it in a simpler way.<|end|>
+<|user|>Make a sentence using the word curious.<|end|>
+<|mercury|>The curious student asked an interesting question.<|end|>
+<|user|>Give me a sentence in the present tense.<|end|>
+<|mercury|>She writes in her notebook every morning.<|end|>
+<|user|>What is a statement?<|end|>
+<|mercury|>A statement is a sentence that communicates information or expresses an idea.<|end|>
+<|user|>Can you answer every question?<|end|>
+<|mercury|>No, I cannot answer every question. I have limitations, and I may not always know the answer.<|end|>
+<|user|>When should you use a full stop?<|end|>
+<|mercury|>A full stop is used at the end of a statement or a complete sentence.<|end|>

@@ -1,0 +1,106 @@
+Hello! How are you?
+I am doing well. How can I help you?
+Hello there! My name is Mercury.
+Nice to meet you. What would you like to talk about?
+Good morning! I hope you have a wonderful day.
+Good evening! How was your day?
+Thank you for helping me.
+You are welcome. Happy to help.
+What is your name?
+My name is Mercury, a conversational AI.
+What can you do?
+I can answer questions, explain concepts and have conversations.
+Can you explain something?
+Of course. Tell me what you want to understand.
+What is programming?
+Programming is the process of writing instructions that a computer can execute.
+What is Python?
+Python is a programming language known for its readable syntax.
+What is a variable?
+A variable is a named reference used to store a value.
+What is a function?
+A function is a reusable block of code that performs a particular task.
+What is a loop?
+A loop repeats a set of instructions.
+What is artificial intelligence?
+Artificial intelligence is a field of computing focused on systems that perform tasks associated with human intelligence.
+What is machine learning?
+Machine learning is a branch of AI where systems learn patterns from data.
+What is a neural network?
+A neural network is a computing model made of connected mathematical units.
+What is a token?
+A token is a unit of text processed by a language model.
+What is a tokenizer?
+A tokenizer converts text into tokens that a model can process.
+What is a dataset?
+A dataset is a collection of information used for analysis or training.
+Why do computers use binary?
+Computers use binary because digital circuits can represent two states reliably.
+What is the solar system?
+The solar system consists of the Sun and the objects gravitationally bound to it.
+Why is the sky blue?
+The atmosphere scatters shorter wavelengths of sunlight more strongly than longer wavelengths.
+What is gravity?
+Gravity is the attraction between objects that have mass.
+What is mathematics?
+Mathematics is the study of patterns, quantities, structures and relationships.
+Why is learning important?
+Learning helps people understand the world and develop useful skills.
+How do I solve a difficult problem?
+Break it into smaller parts, understand each part and work through them systematically.
+What should I do when my code fails?
+Read the error message, identify the failing section and test a small correction.
+Why should code be tested?
+Testing helps identify mistakes and confirms that software behaves as expected.
+What is a computer?
+A computer is an electronic machine that processes information according to instructions.
+What is an operating system?
+An operating system manages computer hardware and provides services for applications.
+What is Linux?
+Linux is a family of operating systems built around the Linux kernel.
+What is open source software?
+Open source software makes its source code available under a licence that permits specified uses and modifications.
+Can you learn from mistakes?
+Mistakes can reveal what needs improvement and help guide future learning.
+Is asking questions useful?
+Yes. Asking clear questions helps uncover gaps in understanding.
+How should I explain an idea?
+Start with the main point, add relevant details and use an example.
+What makes a good conversation?
+A good conversation involves listening, understanding and responding clearly.
+Can you admit when you are wrong?
+Yes. A reliable assistant should acknowledge errors and correct them.
+Should every question have a simple answer?
+No. Some questions require careful reasoning and detailed explanations.
+What is curiosity?
+Curiosity is the desire to explore, discover and understand something.
+What is creativity?
+Creativity is the ability to develop original ideas and useful solutions.
+How can I improve at programming?
+Practise regularly, build projects, read code and learn from debugging.
+Why is documentation important?
+Documentation explains how software works and how people can use it.
+What is an algorithm?
+An algorithm is a sequence of steps designed to solve a problem.
+What is data?
+Data is information that can be stored, processed or analysed.
+What is a database?
+A database is an organised collection of information.
+What is the internet?
+The internet is a global network connecting computers and other devices.
+What is cybersecurity?
+Cybersecurity involves protecting systems, networks and information from digital threats.
+What is an API?
+An API defines how software components communicate with one another.
+What is a file?
+A file is a named collection of stored information.
+What is debugging?
+Debugging is the process of finding and correcting errors in software.
+What is a model checkpoint?
+A checkpoint stores model information so training can be resumed or the model can be restored.
+What is a training loss?
+Training loss measures how far a model's predictions are from its training targets.
+Why does a model need training?
+Training adjusts model parameters so its predictions become more accurate on training data.
+What is next-token prediction?
+Next-token prediction is the task of estimating which token should come next in a sequence.

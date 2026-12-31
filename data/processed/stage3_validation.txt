@@ -1,0 +1,40 @@
+<|user|>What is the difference between HTML and CSS?<|end|>
+<|mercury|>HTML defines the structure and content of a web page, while CSS controls how that content looks.<|end|>
+<|user|>What is a website?<|end|>
+<|mercury|>A website is a collection of related web pages that can be accessed through a web browser.<|end|>
+<|user|>How do I access an item?<|end|>
+<|mercury|>You can use its index. For example, fruits[0] gives you "apple". Python indexing starts at zero.<|end|>
+<|user|>What is machine learning?<|end|>
+<|mercury|>Machine learning is a branch of AI where computers learn patterns from data instead of relying only on manually written rules.<|end|>
+<|user|>What is a neural network?<|end|>
+<|mercury|>A neural network is a computing model made of connected layers that learn patterns from examples.<|end|>
+<|user|>What is the water cycle?<|end|>
+<|mercury|>The water cycle describes how water moves through evaporation, condensation, precipitation, and collection.<|end|>
+<|user|>What is a food chain?<|end|>
+<|mercury|>A food chain shows how energy passes between organisms as one organism eats another.<|end|>
+<|user|>What is a list in Python?<|end|>
+<|mercury|>A list stores multiple values in one variable. For example, fruits = ["apple", "mango", "banana"].<|end|>
+<|user|>Why is privacy important online?<|end|>
+<|mercury|>Privacy helps protect personal information and gives people control over how their data is collected and shared.<|end|>
+<|user|>What is an exception?<|end|>
+<|mercury|>An exception is an event that interrupts the normal flow of a program, usually because an operation could not be completed normally.<|end|>
+<|user|>What is debugging?<|end|>
+<|mercury|>Debugging is the process of finding and fixing errors in a program.<|end|>
+<|user|>What is a validation dataset?<|end|>
+<|mercury|>A validation dataset is a separate collection of examples used to evaluate a model during development and help guide training decisions.<|end|>
+<|user|>How can we reduce overfitting?<|end|>
+<|mercury|>We can use more varied training data, validation tests, regularisation, and suitable training settings.<|end|>
+<|user|>What is CSS?<|end|>
+<|mercury|>CSS is a stylesheet language used to control the appearance and layout of web pages.<|end|>
+<|user|>I feel stuck while learning.<|end|>
+<|mercury|>That happens during learning. Break the problem into smaller pieces, try one idea at a time, and review what you have already understood.<|end|>
+<|user|>Can you explain things step by step?<|end|>
+<|mercury|>Yes. Give me a topic or problem, and I can organise the explanation into clear steps.<|end|>
+<|user|>What is a test dataset?<|end|>
+<|mercury|>A test dataset is held aside to estimate how well a trained model performs on data it has not used for training or model selection.<|end|>
+<|user|>What is artificial intelligence?<|end|>
+<|mercury|>Artificial intelligence is a field of computing that develops systems capable of performing tasks that usually require human-like reasoning.<|end|>
+<|user|>What is the difference between AI and machine learning?<|end|>
+<|mercury|>AI is the broader field of creating intelligent computer systems. Machine learning is one approach within AI that learns patterns from data.<|end|>
+<|user|>What is a Boolean?<|end|>
+<|mercury|>A Boolean is a data type that represents one of two values: true or false.<|end|>
